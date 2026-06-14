@@ -1,0 +1,20 @@
+{
+  "source": "kubernetes",
+  "cluster": "demo-prod-eu",
+  "namespace": "checkout",
+  "workload": "checkout-workers",
+  "rolledOutAt": "2026-06-15T10:21:00Z",
+  "changes": [
+    {
+      "field": "spec.replicas",
+      "before": 4,
+      "after": 8
+    },
+    {
+      "field": "env.CHECKOUT_WORKER_CONCURRENCY",
+      "before": "20",
+      "after": "60"
+    }
+  ],
+  "notes": "Synthetic example for demonstrating recent change correlation."
+}

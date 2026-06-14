@@ -1,0 +1,5 @@
+{"timestamp":"2026-06-15T09:10:42Z","source":"api-gateway","service":"payments-api","route":"/checkout/pay","status":200,"upstream_ms":188,"request_id":"demo-req-1001"}
+{"timestamp":"2026-06-15T09:12:08Z","source":"api-gateway","service":"payments-api","route":"/checkout/pay","status":503,"upstream_ms":10002,"error":"upstream_timeout","request_id":"demo-req-1002"}
+{"timestamp":"2026-06-15T09:12:19Z","source":"api-gateway","service":"payments-api","route":"/checkout/pay","status":503,"upstream_ms":10001,"error":"upstream_timeout","request_id":"demo-req-1003"}
+{"timestamp":"2026-06-15T09:12:44Z","source":"api-gateway","service":"payments-api","route":"/checkout/status","status":503,"upstream_ms":10005,"error":"upstream_timeout","request_id":"demo-req-1004"}
+{"timestamp":"2026-06-15T09:13:02Z","source":"api-gateway","service":"payments-api","route":"/checkout/pay","status":200,"upstream_ms":322,"request_id":"demo-req-1005"}

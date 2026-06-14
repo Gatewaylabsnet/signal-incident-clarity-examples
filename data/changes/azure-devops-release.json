@@ -1,0 +1,23 @@
+{
+  "source": "azure-devops",
+  "deploymentId": "ado-2026.06.15.1842",
+  "project": "gatewaylabs-demo",
+  "service": "payments-api",
+  "environment": "production",
+  "completedAt": "2026-06-15T09:03:11Z",
+  "changes": [
+    {
+      "type": "app_setting",
+      "name": "PAYMENTS_UPSTREAM_TIMEOUT_SECONDS",
+      "before": "30",
+      "after": "10"
+    },
+    {
+      "type": "health_probe",
+      "name": "readinessPath",
+      "before": "/health/ready",
+      "after": "/readyz"
+    }
+  ],
+  "notes": "Synthetic example. Not a real deployment."
+}

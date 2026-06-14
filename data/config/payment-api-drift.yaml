@@ -1,0 +1,11 @@
+service: payments-api
+environment: production
+known_good:
+  PAYMENTS_UPSTREAM_TIMEOUT_SECONDS: "30"
+  readinessPath: /health/ready
+current:
+  PAYMENTS_UPSTREAM_TIMEOUT_SECONDS: "10"
+  readinessPath: /readyz
+signal_hint:
+  suspected_effect: upstream timeout spike
+  suggested_follow_up: compare config with staging and rollback timeout/probe if confirmed
